@@ -1,0 +1,16 @@
+@for (infor of carpetasArchivos; track $index) {
+  {{ infor }}
+}
+
+<input [(ngModel)]="NombreFixero" />
+<button (click)="copiar()">Copiar</button>
+
+<p> {{ contenido }} </p>
+
+<input [(ngModel)]="rutaEx10"/>
+<button (click)="contar()">Contar</button>
+<p>Cantidad de fixeros: {{ cantFitxeros }}</p>
+<p>Cantidad de Carpetas: {{ cantCarpetas }}</p>
+
+<input type="file" (change)="onFileSelected($event)" />
+<p>{{ nomFitxer }}</p>
